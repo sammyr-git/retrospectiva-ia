@@ -1,0 +1,14 @@
+# seus dados de uso (pessoais): nunca suba
+dados/
+# vídeo gerado e arquivos de trabalho
+renders/
+index.html
+compositions/
+snapshots/
+.hyperframes/
+.thumbnails/
+.waveform-cache/
+node_modules/
+# música: cada um coloca a sua (direitos autorais)
+assets/music/*
+!assets/music/LEIA-ME.md

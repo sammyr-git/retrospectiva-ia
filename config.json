@@ -1,0 +1,15 @@
+{
+  "ano": 2026,
+  "musica": {
+    "arquivo": "assets/music/musica.mp3",
+    "inicio": 12.12,
+    "volume": 0.62
+  },
+  "cta": {
+    "ativo": true,
+    "titulo": "Quer um vídeo assim?",
+    "chamada": "Comenta",
+    "palavra": "RETROSPECTIVA",
+    "linhas": ["e receba o **repositório**", "que faz um vídeo assim."]
+  }
+}

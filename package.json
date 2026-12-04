@@ -1,0 +1,20 @@
+{
+  "name": "retrospectiva-ia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gere um vídeo vertical estilo retrospectiva com o seu uso de IA (Claude Code, Codex e Antigravity), a partir dos logs locais lidos pelo ccusage.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "coletar": "node scripts/coletar.mjs",
+    "analisar": "node scripts/analisar.mjs",
+    "batidas": "node scripts/batidas.mjs",
+    "gerar": "node scripts/gerar.mjs",
+    "exemplo": "node scripts/gerar.mjs --exemplo",
+    "tudo": "node scripts/coletar.mjs && node scripts/analisar.mjs && node scripts/gerar.mjs",
+    "preview": "npx --yes hyperframes@0.10.10 preview",
+    "check": "npx --yes hyperframes@0.10.10 check",
+    "render": "npx --yes hyperframes@0.10.10 render --output renders/retrospectiva.mp4"
+  },
+  "license": "MIT"
+}
